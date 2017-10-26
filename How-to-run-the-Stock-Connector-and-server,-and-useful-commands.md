@@ -4,6 +4,7 @@
 * Load cmd and change the working directory to the location of the files
 * Check java is installed (enter "java -version" in your cmd), if not install java
 * Enter "set path=%path%;C:\Program Files\Java\jdk1.5.0_09\bin" 
+<br /> See [here](https://stackoverflow.com/questions/16137713/how-do-i-run-a-java-program-from-the-command-line-on-windows) for a further example on how to do this
 <br /> **IMPORTANT**! "**jdk1.5.0_09**" must be your version of java. 
 <br />To check this enter "java -version" in your cmd and look for "_java version "1.8.0_144"_"
 <br />^this allows the java compiler to function
