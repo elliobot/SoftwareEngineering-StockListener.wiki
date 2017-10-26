@@ -20,8 +20,8 @@
 * in the cmd enter "ipconfig"
 * look for "_ IPv4 Address_"
 * Copy this into the stockConnector.java file 
-          * System.out.println("Connecting to " + "**10.5.34.166**" + " on port " + port)
-          * Socket clientSocket = new Socket("**10.5.34.166**", port)
+          <br />//System.out.println("Connecting to " + "**10.5.34.166**" + " on port " + port)
+          <br />//Socket clientSocket = new Socket("**10.5.34.166**", port)
 * Any instance of the ip must be you local address
 
 # Useful commands
