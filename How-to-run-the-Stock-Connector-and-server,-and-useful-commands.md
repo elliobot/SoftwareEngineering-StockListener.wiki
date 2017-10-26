@@ -30,6 +30,9 @@
 # Useful commands
 * HELO - a handshake, doesn't do much but it gets a message from the server
 
+# Useful Links
+* [Padlet](https://padlet.com/keukpa/SE2)
+
 # Author and suggestions
 * Written by Ben
 * Feel free to suggest changes/improvements to the wiki
