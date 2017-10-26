@@ -11,5 +11,18 @@
 # Running the programs
 * To run a program AFTER compiling enter "java [program name]"
 
+# Connecting to the server
+## Running it locally
+* Compile "_STSServer.java_" (javac STSServer.java)
+* Run it using "java STSServer"
+* **YOU MAY BE PROMPTED TO GRANT ACCESS THROUGH YOUR FIREWALL, THIS IS REQUIRED**
+## Finding the IP of the server
+* in the cmd enter "ipconfig"
+* look for "_ IPv4 Address_"
+* Copy this into the stockConnector.java file 
+          * System.out.println("Connecting to " + "**10.5.34.166**" + " on port " + port)
+          * Socket clientSocket = new Socket("**10.5.34.166**", port)
+* Any instance of the ip must be you local address
+
 # Useful commands
 * HELO - a handshake, doesn't do much but it gets a message from the server
