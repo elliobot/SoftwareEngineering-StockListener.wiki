@@ -26,3 +26,7 @@
 
 # Useful commands
 * HELO - a handshake, doesn't do much but it gets a message from the server
+
+# Author and suggestions
+* Written by Ben
+* Feel free to suggestion changes/improvements to the wiki
