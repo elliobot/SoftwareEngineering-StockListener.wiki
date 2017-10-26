@@ -29,4 +29,4 @@
 
 # Author and suggestions
 * Written by Ben
-* Feel free to suggestion changes/improvements to the wiki
+* Feel free to suggest changes/improvements to the wiki
