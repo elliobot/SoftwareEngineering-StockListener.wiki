@@ -23,7 +23,7 @@
 ### Examples
           System.out.println("Connecting to " + "**10.5.34.166**" + " on port " + port)
           Socket clientSocket = new Socket("**10.5.34.166**", port)
-* Any instance of the ip must be you local address
+* Any instance of the ip must be you local address, in its current state
 
 # Useful commands
 * HELO - a handshake, doesn't do much but it gets a message from the server
