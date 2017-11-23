@@ -1,15 +1,15 @@
-HELO
- 
-EXIT
+**HELO** - Gets the local and remote socket addresses. 
 
-REGI
+**EXIT** - Closes/resets the connection
 
-DISP
+**REGI** - Allows authentication with the system
 
-BUY
+**DISP** - Displays current stock market values
 
-SELL
+**BUY** - Allows the purchasing of shares
 
-CASH
+**SELL** - Allows the selling of shares
 
-HELP
+**CASH** - Displays remaining cash values
+
+**HELP** - Displays a list of commands
