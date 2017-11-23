@@ -4,3 +4,4 @@
 **16:39** Bug fixing in client connection (crashing on empty input).
 **16:41** Adding list of commands to a Wiki.
 **16:55** Bug fixing continued...
+**17:48** Fixed the multithreading issues.
