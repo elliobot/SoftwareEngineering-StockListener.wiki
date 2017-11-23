@@ -1,8 +1,15 @@
-HELO 
+HELO
+ 
 EXIT
+
 REGI
+
 DISP
+
 BUY
+
 SELL
+
 CASH
+
 HELP
