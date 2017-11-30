@@ -6,9 +6,9 @@
 
 **DISP** - Displays current stock market values
 
-**BUY** - Allows the purchasing of shares
+**BUY** - Allows the purchasing of shares - "BUY:{share_name}:{quantity}:{userid}"
 
-**SELL** - Allows the selling of shares
+**SELL** - Allows the selling of shares - "SELL:{share_name}:{quantity}:{userid}"
 
 **CASH** - Displays remaining cash values
 
