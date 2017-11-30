@@ -11,3 +11,9 @@
 **16:55-** Bug fixing continued...
 
 **17:48-** Fixed the multithreading issues.
+
+## Chris + Elliot 30th November
+**14:30** - completetion of buying shares
+**14:35** - demonstration of functionality
+**14:44** - improving functionailty 
+**17:09** - completetion of disp
