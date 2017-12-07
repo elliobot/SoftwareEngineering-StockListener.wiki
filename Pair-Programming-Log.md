@@ -20,3 +20,7 @@
 **14:44** - improving functionailty.
 
 **17:09** - completetion of disp.
+
+## Chris + Ben + Sithanga 7th December
+**16:30** - Singleton implemented on server
+
