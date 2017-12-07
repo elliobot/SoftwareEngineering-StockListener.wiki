@@ -24,3 +24,5 @@
 ## Chris + Ben + Sithanga 7th December
 **16:30** - Singleton implemented on server
 
+**xx:xx** - Implementation of profit
+
